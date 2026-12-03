@@ -2,9 +2,9 @@
 name = "protocrate"
 version = "0.1.1"
 authors = ["Einride <open-source@einride.tech>"]
-description = "Tool for generating a Rust crate from a tree of protobuf files."
+description = "DEPRECATED: This crate is no longer maintained on crates.io. See https://github.com/neoeinstein/protoc-gen-prost/tree/main/protoc-gen-prost-crate instead."
 categories = ["command-line-utilities", "network-programming"]
-keywords = ["grpc", "protobuf"]
+keywords = ["grpc", "protobuf", "deprecated"]
 repository = "https://github.com/einride/protocrate-rs"
 readme = "README.md"
 license = "MIT"
