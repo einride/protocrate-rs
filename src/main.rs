@@ -39,6 +39,7 @@ struct Opt {
 }
 
 fn main() -> Result<()> {
+    println!("warning: protocrate-rs is no longer maintained. See https://crates.io/crates/protoc-gen-prost-crate instead.");
     let opt = Opt::from_args();
     let src_dir = opt.output_dir.join("src");
     let resources_dir = opt.output_dir.join("resources");
